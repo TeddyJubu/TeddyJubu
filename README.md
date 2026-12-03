@@ -31,7 +31,7 @@ Full-stack builder at **Tiblings Studio** — I ship AI apps, e-commerce experie
 
 ## Activity
 
-<a href="https://git-wrapped.com/2026/TeddyJubu"><img src="https://git-wrapped.com/api/github/wrapped-card?username=TeddyJubu&theme=0" alt="@TeddyJubu's GitHub Wrapped 2026" width="600" /></a>
+<a href="https://git-wrapped.com/2026/TeddyJubu"><img src="https://git-wrapped.com/api/github/wrapped-card?username=TeddyJubu" alt="@TeddyJubu's GitHub Wrapped 2026" width="600" /></a>
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TeddyJubu&show_icons=true&hide_border=true&theme=default)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TeddyJubu&layout=compact&hide_border=true)
