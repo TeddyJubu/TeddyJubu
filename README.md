@@ -28,6 +28,7 @@ I’m Syeed Jobayer, a product-minded engineer building AI agents and useful sof
 | :--- | :--- |
 | **[Photograph](https://github.com/TeddyJubu/photograph)** | Local-first macOS photo editor, non-destructive WebGL2 engine and optional AI assistance. |
 | **[Loom Fashion Studio](https://github.com/TeddyJubu/loom-fashion-studio)** | AI fashion workbench with editable design assets, workspace isolation and generation budgets. |
+| **[VTON Extension](https://github.com/TeddyJubu/vton-extension)** | AI-powered virtual fitting room in the browser with a local-first wardrobe, user-controlled provider keys and explicit paid-edit approval. |
 
 ### 03 / Products that solve real problems
 
