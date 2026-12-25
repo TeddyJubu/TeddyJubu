@@ -1,47 +1,56 @@
-# Syeed Jobayer (Teddy)
+![Make things that help people — products, agents, engineering](./assets/profile-banner.svg)
 
-### AI Agent Engineer · Full-stack Product Engineer
+# Hey, I'm Teddy! 👋
 
-I build practical AI systems that connect models to real workflows: agents that research, use tools, remember context, and know when to ask a human before taking action.
+### Full stack Product & Agentic system Engineer
 
-At [Triple Labs](https://triplelabs.dev), I bring product design and engineering together, from a working prototype to a maintainable application.
+I’m Syeed Jobayer, a product-minded engineer building AI agents and useful software at [Triple Labs](https://triplelabs.dev). I enjoy turning a messy problem into a tool that feels simple to use.
 
-**Open to remote AI engineering and full-stack product engineering opportunities.** Based in Dhaka, Bangladesh; working with teams worldwide.
+**Open to remote engineering opportunities** · Dhaka, Bangladesh · Working worldwide
 
 [LinkedIn](https://www.linkedin.com/in/teddy-burtonburger/) · [Triple Labs](https://triplelabs.dev) · [Email](mailto:syeedmdjobayer@gmail.com)
 
 ---
 
-## Featured work
+## ✳️ The things I'm building
 
-| Project | What it demonstrates |
+### 01 / Agentic systems & research
+
+| Project | In a nutshell |
 | :--- | :--- |
-| **[Wabot Agent](https://github.com/TeddyJubu/wabot-agent)** | Python / FastAPI agent platform: model routing, memory, tool integrations, operator controls, offline tests and evaluation. |
-| **[Founder Radar](https://github.com/TeddyJubu/founder-radar)** | Evidence-first research pipeline with deterministic eligibility, deduplication, source provenance and LLM-assisted QA. · Python / SQLite |
-| **[TrendRadar](https://github.com/TeddyJubu/TrendRadar)** · [Live demo](https://befitting-panther-390.convex.site/) | A research dashboard with a dated forecast ledger, realtime data, source retrieval and transparent baseline evaluation. · JavaScript / Convex / Context.dev / Firecrawl |
-| **[Photograph](https://github.com/TeddyJubu/photograph)** | Local-first, non-destructive macOS photo editing with a WebGL2 engine, accessible controls and optional AI assistance. · Tauri / React / TypeScript |
-| **[Wabot](https://github.com/TeddyJubu/wabot)** | Go messaging transport daemon and CLI with authenticated HTTP APIs, persistent sessions and webhook integration. |
-| **[Triple Labs Board](https://github.com/TeddyJubu/triple-labs-board)** | Mac project workspace with team sync, a source-linked project brief and an assistant that suggests tasks. · TypeScript / Swift / Cloudflare |
+| **[Wabot Agent](https://github.com/TeddyJubu/wabot-agent)** | Tool-using WhatsApp agents with memory, model routing, operator controls, and evaluation. |
+| **[Founder Radar](https://github.com/TeddyJubu/founder-radar)** | Evidence-first startup discovery: deterministic pipelines, source provenance and QA. |
+| **[TrendRadar](https://github.com/TeddyJubu/TrendRadar)** · [Try it live ↗](https://befitting-panther-390.convex.site/) | A research dashboard with real source retrieval and a transparent forecast ledger. |
 
-More experiments: [Photograph agent skill](https://github.com/TeddyJubu/photograph-photo-editor) · [Bank Statement Converter](https://github.com/TeddyJubu/Bank-Statement-Converter) · [OpenGather](https://github.com/TeddyJubu/opengather).
+### 02 / Creative technology
 
-## How I approach engineering
-
-- **Agent reliability:** deterministic checks around probabilistic models, narrow tool interfaces, human approvals and clear failure states.
-- **Data and privacy:** local-first workflows where practical, scoped credentials, tenant isolation and source traceability.
-- **Product quality:** usable interfaces, reproducible setup, automated tests, and thoughtful deployment.
-
-## Technical toolkit
-
-| Domain | Tools |
+| Project | In a nutshell |
 | :--- | :--- |
-| AI & agents | OpenAI Agents SDK, MCP, OpenRouter, local models, Firecrawl, Context.dev |
-| Application engineering | TypeScript, React, Next.js, Python, FastAPI, Go |
-| Data & infrastructure | PostgreSQL, SQLite, Supabase, Convex, Cloudflare, Docker |
-| Desktop & UX | Tauri, Electron, WebGL, Swift, design systems |
+| **[Photograph](https://github.com/TeddyJubu/photograph)** | Local-first macOS photo editor, non-destructive WebGL2 engine and optional AI assistance. |
+| **[Loom Fashion Studio](https://github.com/TeddyJubu/loom-fashion-studio)** | AI fashion workbench with editable design assets, workspace isolation and generation budgets. |
 
-## Beyond public repositories
+### 03 / Products that solve real problems
 
-My freelance and studio work spans conversational assistants, e-commerce workflows, customer support, membership systems and web products. I can discuss the architecture and trade-offs of suitable client work without disclosing confidential code or data.
+| Project | In a nutshell |
+| :--- | :--- |
+| **[Triple Labs Board](https://github.com/TeddyJubu/triple-labs-board)** | A Mac project workspace with team sync, source-linked briefs and suggested tasks. |
+| **[Support Tickets App](https://github.com/TeddyJubu/support-tickets-app)** | E-commerce helpdesk with AI drafts, human review and explicit send approval. |
+| **[The Women's Collective](https://github.com/TeddyJubu/TWC-Natasa)** | Full-stack membership and community platform with account, event and admin workflows. |
 
-**Let's talk.** I'm interested in teams building reliable AI products, agent infrastructure, and developer tools.
+*Under the hood:* [Wabot](https://github.com/TeddyJubu/wabot) (Go transport and CLI) · [Photograph editing skill](https://github.com/TeddyJubu/photograph-photo-editor) (agent-native workflow).
+
+---
+
+## 🧩 How I work
+
+**Product design** — understand the workflow, make the interface feel intuitive, build the smallest useful version.
+
+**Agent engineering** — model routing, MCP/tool integrations, context, memory, deterministic guardrails and human approval.
+
+**Full-stack engineering** — reliable APIs, scoped access, persistent data, automated testing and maintainable deployments.
+
+`TypeScript` · `Python` · `Go` · `React` · `Next.js` · `FastAPI` · `PostgreSQL` · `Convex` · `Cloudflare` · `Tauri` · `Docker`
+
+## 🤝 Let's build something useful
+
+I’m drawn to teams building dependable agentic systems, developer tools and thoughtful products. I can walk you through my public projects and discuss appropriate client work without sharing confidential details.
