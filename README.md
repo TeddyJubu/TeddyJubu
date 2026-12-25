@@ -1,49 +1,47 @@
 # Syeed Jobayer (Teddy)
 
-I build AI apps, agents and online stores for clients at **Triple Labs**: from the first prototype to the version real customers use.
+### AI Agent Engineer · Full-stack Product Engineer
 
-📍 Dhaka, Bangladesh · working with clients worldwide · 💼 [LinkedIn](https://www.linkedin.com/in/teddy-burtonburger/) · 📧 syeedmdjobayer@gmail.com
+I build practical AI systems that connect models to real workflows: agents that research, use tools, remember context, and know when to ask a human before taking action.
 
-## What I build
+At [Triple Labs](https://triplelabs.dev), I bring product design and engineering together, from a working prototype to a maintainable application.
 
-- **AI products and agents.** Multi-step tools that plan, show the cost, and wait for approval before they act. Chat, WhatsApp and email agents.
-- **Full-stack web apps.** TypeScript, React and Next.js on the front; Node, Python and Go behind it; Supabase, Cloudflare and Postgres for data.
-- **E-commerce and booking.** Stores, AI shopping assistants, helpdesks, membership and booking flows.
+**Open to remote AI engineering and full-stack product engineering opportunities.** Based in Dhaka, Bangladesh; working with teams worldwide.
 
-## Open-source work
+[LinkedIn](https://www.linkedin.com/in/teddy-burtonburger/) · [Triple Labs](https://triplelabs.dev) · [Email](mailto:syeedmdjobayer@gmail.com)
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [bloom-studio](https://github.com/TeddyJubu/bloom-studio) | AI image and fashion studio: a Claude agent plus fal.ai image models, with a rights check on every image. | TypeScript, Claude, fal.ai |
-| [wabot-agent](https://github.com/TeddyJubu/wabot-agent) | WhatsApp automation agent with a dashboard, device pairing, VPS deploy scripts, tests and evals. | Python, FastAPI, OpenAI Agents SDK |
-| [qoder-headshot](https://github.com/TeddyJubu/qoder-headshot) | Turns any photo into a professional headshot, right in the browser. Six looks, before/after view, history kept locally. | TypeScript, GPT Image via Pollinations |
-| [Bank-Statement-Converter](https://github.com/TeddyJubu/Bank-Statement-Converter) | Turns bank statement PDFs into Excel or CSV. | TypeScript, Gemini |
-| [wabot](https://github.com/TeddyJubu/wabot) | WhatsApp daemon and `wa` command-line tool. | Go, whatsmeow |
-| [QR-particle](https://github.com/TeddyJubu/QR-particle) | Particle-style QR code generator. [Live demo](https://v0-image-to-particles-b4.vercel.app) | Next.js |
+---
 
-More: [opengather](https://github.com/TeddyJubu/opengather) (self-hostable event platform, in development) · [aqua-site](https://github.com/TeddyJubu/aqua-site) (demo store with an AI shopping assistant) · [triple-labs-board](https://github.com/TeddyJubu/triple-labs-board) (studio project board as a Mac app)
+## Featured work
 
-## Client work
+| Project | What it demonstrates |
+| :--- | :--- |
+| **[Wabot Agent](https://github.com/TeddyJubu/wabot-agent)** | Python / FastAPI agent platform: model routing, memory, tool integrations, operator controls, offline tests and evaluation. |
+| **[Founder Radar](https://github.com/TeddyJubu/founder-radar)** | Evidence-first research pipeline with deterministic eligibility, deduplication, source provenance and LLM-assisted QA. · Python / SQLite |
+| **[TrendRadar](https://github.com/TeddyJubu/TrendRadar)** · [Live demo](https://befitting-panther-390.convex.site/) | A research dashboard with a dated forecast ledger, realtime data, source retrieval and transparent baseline evaluation. · JavaScript / Convex / Context.dev / Firecrawl |
+| **[Photograph](https://github.com/TeddyJubu/photograph)** | Local-first, non-destructive macOS photo editing with a WebGL2 engine, accessible controls and optional AI assistance. · Tauri / React / TypeScript |
+| **[Wabot](https://github.com/TeddyJubu/wabot)** | Go messaging transport daemon and CLI with authenticated HTTP APIs, persistent sessions and webhook integration. |
+| **[Triple Labs Board](https://github.com/TeddyJubu/triple-labs-board)** | Mac project workspace with team sync, a source-linked project brief and an assistant that suggests tasks. · TypeScript / Swift / Cloudflare |
 
-At Triple Labs I've shipped an online care platform with video booking and an admin inbox, an AI helpdesk for a direct-to-consumer brand, membership sites, and fashion e-commerce. Client code stays under the client's license. Ask me for a walkthrough.
+More experiments: [Photograph agent skill](https://github.com/TeddyJubu/photograph-photo-editor) · [Bank Statement Converter](https://github.com/TeddyJubu/Bank-Statement-Converter) · [OpenGather](https://github.com/TeddyJubu/opengather).
 
-## Stack
+## How I approach engineering
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+- **Agent reliability:** deterministic checks around probabilistic models, narrow tool interfaces, human approvals and clear failure states.
+- **Data and privacy:** local-first workflows where practical, scoped credentials, tenant isolation and source traceability.
+- **Product quality:** usable interfaces, reproducible setup, automated tests, and thoughtful deployment.
 
-## 2026 in numbers
+## Technical toolkit
 
-<a href="https://git-wrapped.com/2026/TeddyJubu"><img src="./wrapped-2026.png" alt="TeddyJubu's 2026 on GitHub: 3,918 commits, a 50-day streak, mostly TypeScript and Python" width="560" /></a>
+| Domain | Tools |
+| :--- | :--- |
+| AI & agents | OpenAI Agents SDK, MCP, OpenRouter, local models, Firecrawl, Context.dev |
+| Application engineering | TypeScript, React, Next.js, Python, FastAPI, Go |
+| Data & infrastructure | PostgreSQL, SQLite, Supabase, Convex, Cloudflare, Docker |
+| Desktop & UX | Tauri, Electron, WebGL, Swift, design systems |
 
-## Work with me
+## Beyond public repositories
 
-I take on AI features, full-stack builds and store work. The fastest way to reach me is email or [LinkedIn](https://www.linkedin.com/in/teddy-burtonburger/).
+My freelance and studio work spans conversational assistants, e-commerce workflows, customer support, membership systems and web products. I can discuss the architecture and trade-offs of suitable client work without disclosing confidential code or data.
+
+**Let's talk.** I'm interested in teams building reliable AI products, agent infrastructure, and developer tools.
