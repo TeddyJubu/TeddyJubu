@@ -12,6 +12,20 @@ I’m Syeed Jobayer, a product-minded engineer building AI agents and useful sof
 
 ---
 
+## 🌱 Open-source contributions
+
+**[Spark Ace Harness](https://github.com/XHToken/spark-ace-harness)** · 3 merged upstream PRs · December 2026
+
+Contributing to a cross-platform agent harness for local models. I focus on making long-running agents more predictable and reliable, working through maintainer feedback and regression tests.
+
+| Merged change | What it improves |
+| :--- | :--- |
+| [#22 — Delivery validation](https://github.com/XHToken/spark-ace-harness/pull/22) | Binds character limits to the correct deliverable, avoiding unnecessary rewrites. Reviewer reproduced the bug, verified the regression, and all eight CI checks passed. |
+| [#5 — Bounded agent execution](https://github.com/XHToken/spark-ace-harness/pull/5) | Adds wall-time, step and token limits with explicit failure outcomes for runaway agent loops. |
+| [#4 — Resource lifecycle](https://github.com/XHToken/spark-ace-harness/pull/4) | Fixes late process callbacks and privacy-worker recovery; checks passed on Linux, macOS and Windows. |
+
+---
+
 ## ✳️ The things I'm building
 
 ### 01 / Agentic systems & research
